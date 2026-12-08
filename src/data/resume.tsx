@@ -750,6 +750,18 @@ export const DATA = {
   ],
   personalAchievements: [
     {
+      title: "International Radiochemistry Olympiad (IRChO)",
+      dates: "November 2026",
+      description:
+        "Placed **second** representing India in the inaugural International Radiochemistry Olympiad final. [Official results](https://ircho.org/results)",
+    },
+    {
+      title: "Young Innovator Internship Challenge (YIIC)",
+      dates: "2026",
+      description:
+        "Earned a [Certificate of Excellence](/certificates/yiic-2026.jpg) from Scaler School of Technology for my work during the five-week internship.",
+    },
+    {
       title: "AI Vulnerability Challenge - Xavier University",
       dates: "2026",
       description:

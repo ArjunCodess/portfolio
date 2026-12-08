@@ -3,6 +3,13 @@ export const CERTIFICATE_GROUPS = [
     title: "Programs and awards",
     cards: [
       {
+        src: "/certificates/yiic-2026.jpg",
+        title: "Young Innovator Internship Challenge",
+        description: "Certificate of Excellence, 2026",
+        content:
+          "Scaler School of Technology awarded me a Certificate of Excellence for my work during the five-week Young Innovator Internship Challenge.",
+      },
+      {
         src: "/certificates/fxb-2026.png",
         title: "FXB Climate Advocates",
         description: "Summer 2026",
