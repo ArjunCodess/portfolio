@@ -3,6 +3,13 @@ export const CERTIFICATE_GROUPS = [
     title: "Programs and awards",
     cards: [
       {
+        src: "/certificates/ircho-2026.png",
+        title: "International Radiochemistry Olympiad",
+        description: "Second place, Edition I, 2026",
+        content:
+          "I placed second in the final of the inaugural International Radiochemistry Olympiad, a supervised online examination held on 15 November 2026 and marked by the Organising Committee against a single mark scheme.",
+      },
+      {
         src: "/certificates/yiic-2026.jpg",
         title: "Young Innovator Internship Challenge",
         description: "Certificate of Excellence, 2026",

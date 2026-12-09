@@ -753,7 +753,7 @@ export const DATA = {
       title: "International Radiochemistry Olympiad (IRChO)",
       dates: "November 2026",
       description:
-        "Placed **second** representing India in the inaugural International Radiochemistry Olympiad final. [Official results](https://ircho.org/results)",
+        "Placed **second** representing India in the inaugural International Radiochemistry Olympiad final. [Diploma](/certificates/ircho-2026.png) · [Official results](https://ircho.org/results)",
     },
     {
       title: "Young Innovator Internship Challenge (YIIC)",
