@@ -750,6 +750,12 @@ export const DATA = {
   ],
   personalAchievements: [
     {
+      title: "NSUCRYPTO 2026",
+      dates: "2026",
+      description:
+        "Earned **international first place in Round 2** and **international second place in Round 1** in the school student category. Ranked **4th globally** and **1st in India** by score in both rounds, with both rankings tied in Round 1. [Official results](https://nsucrypto.nsu.ru/archive/2026/total_results/)",
+    },
+    {
       title: "International Radiochemistry Olympiad (IRChO)",
       dates: "November 2026",
       description:
