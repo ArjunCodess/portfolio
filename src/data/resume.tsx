@@ -11,7 +11,7 @@ export const DATA = {
   description:
     "I'm a researcher and developer working on neuro-symbolic and interpretable AI for healthcare, genomics, and space debris monitoring.",
   summary:
-    "I'm Arjun, a 16-year-old full-stack developer from India. I taught myself to code because I wanted to build stuff, and now I can't stop. I mostly work with Next.js and TypeScript, but I've also gotten into research: **NGTA was accepted at NeSy 2026 and GenAI4Health 2026, a NeurIPS 2026 workshop**. I also won **first prize at Xavier University's AI Vulnerability Challenge** and was selected for **YC Startup School India (8% acceptance rate)**. I write about what I'm learning on DEV.to, now with **35000+ followers and 420,000+ views**, which has been a great way to think through problems and help others along the way. Outside of coding, I write about life on Medium through **[\"chain reaction.\"](https://arjunwritess.medium.com/list/chain-reaction-575bef231dc9)** and **[\"to my love.\"](https://arjunwritess.medium.com/list/to-my-love-758949c73be0)**. I'm also **CTO at Pilot** and an **associate editor at Synthica**, so there's usually something to build or a paper to read.",
+    "I'm Arjun, a 16-year-old full-stack developer from India. I taught myself to code because I wanted to build stuff, and now I can't stop. I mostly work with Next.js and TypeScript, but I've also gotten into research, with papers accepted at a few venues. I also won **first prize at Xavier University's AI Vulnerability Challenge** and was selected for **YC Startup School India (8% acceptance rate)**. I write about what I'm learning on DEV.to, now with **35000+ followers and 420,000+ views**, which has been a great way to think through problems and help others along the way. Outside of coding, I write about life on Medium through **[\"chain reaction.\"](https://arjunwritess.medium.com/list/chain-reaction-575bef231dc9)** and **[\"to my love.\"](https://arjunwritess.medium.com/list/to-my-love-758949c73be0)**. I'm also **CTO at Pilot** and an **associate editor at Synthica**, so there's usually something to build or a paper to read.",
   avatarUrl: "/me.jpeg",
   skillGroups: [
     {
@@ -228,7 +228,58 @@ export const DATA = {
         "Fully funded residential [Lodha Genius Programme](https://www.lodhageniusprogramme.com/) at Ashoka University run with the Lodha Foundation. On campus from May 16 to June 15, 2026, studying advanced science, math, and research with world-class faculty while collaborating with a highly selective cohort from across India.",
     },
   ],
+  acceptedPapers: [
+    {
+      title:
+        "Testing Freeway Detector Outages, Reporting Delays with Archived Traffic Data",
+      project: "CREST",
+      slug: "isfo-2027",
+      href: "https://github.com/ArjunCodess/CREST",
+      dates: "25–28 May 2027",
+      description:
+        "[ISFO 2027](https://itsaustralia-its-australia-5th-isfo.eventsairsite.com/) is the 5th International Symposium on Freeway and Tollway Operations, the global forum where operators, engineers, and researchers compare how they run the busiest freeways and tollways. The series has met since 2006, in Athens, Honolulu, Berlin, and Vienna, and this edition is the first in Australia. ITS Australia and the Transportation Research Board co-host it at the Melbourne Convention and Exhibition Centre, under TRB's ACP20 Freeway Operations committee.\n\n**Abstract accepted for a speaker presentation** in the Technological Innovations theme. The project code is in [CREST](https://github.com/ArjunCodess/CREST).",
+    },
+    {
+      title:
+        "Dynamic Evidential Routing: An Auditable Neurosymbolic Interface for Clinical Transformers Under Extreme Missingness",
+      project: "NGTA",
+      slug: "genai4health-2026",
+      href: "https://openreview.net/forum?id=ONhXMZVkgE",
+      dates: "12 December 2026",
+      description:
+        "[GenAI4Health @ NeurIPS 2026](https://genai4health.github.io/2026-NeurIPS/) is the Third Workshop on GenAI for Health, held in Sydney during the 40th Conference on Neural Information Processing Systems. It follows the workshops at NeurIPS 2024 and NeurIPS 2025, and brings machine learning researchers together with clinicians on generative AI that can be used safely in care. This edition adds a track on ambient, conversational, and embodied systems.\n\n**Accepted to the workshop.** OpenReview submission [45](https://openreview.net/forum?id=ONhXMZVkgE). The project code is in [NGTA](https://github.com/ArjunCodess/NGTA).",
+    },
+    {
+      title:
+        "Dynamic Evidential Routing: A Neurosymbolic Transformer Interface for Calibrated Clinical Prediction Under Extreme Missingness",
+      project: "NGTA",
+      slug: "nesy-2026",
+      href: "https://openreview.net/forum?id=KE2aEix0TH",
+      dates: "1–4 September 2026",
+      description:
+        "[NeSy 2026](https://2026.nesyconf.org/) is the 20th International Conference on Neurosymbolic Learning and Reasoning, held in Lisbon at the Faculty of Sciences of the University of Lisbon. It is the annual meeting of the Neurosymbolic Learning and Reasoning Association, and the longest-running venue in neurosymbolic AI, every year since 2005. The conference is where the field presents work that joins neural learning with symbolic reasoning.\n\n**Accepted for a poster presentation.** OpenReview submission [141](https://openreview.net/forum?id=KE2aEix0TH). The project code is in [NGTA](https://github.com/ArjunCodess/NGTA).",
+    },
+  ],
   projects: [
+    {
+      title: "CREST",
+      href: "https://github.com/ArjunCodess/CREST",
+      dates: "2026",
+      active: true,
+      category: "Research",
+      featured: true,
+      lead: true,
+      description:
+        "**Abstract accepted for a speaker presentation** at [ISFO 2027](https://itsaustralia-its-australia-5th-isfo.eventsairsite.com/). CREST reconstructs missing freeway measurements, predicts short-horizon queues, and estimates path flows from sparse counts.",
+      technologies: ["Python", "Traffic Estimation", "Research"],
+      links: [
+        {
+          type: "Source Code",
+          href: "https://github.com/ArjunCodess/CREST",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+    },
     {
       title: "HYDRA-ccRCC",
       href: "https://github.com/ArjunCodess/HYDRA-ccRCC",
@@ -346,7 +397,7 @@ export const DATA = {
       category: "Research",
       featured: true,
       description:
-        "**Accepted at [NeSy 2026](https://2026.nesyconf.org/call-for-papers/) and GenAI4Health 2026, a NeurIPS 2026 workshop.** NARS-guided Transformer attention for clinical prediction under extreme missingness, feeding revised symbolic confidence back into attention. NeSy plans primary proceedings in PMLR and a Neurosymbolic Artificial Intelligence journal special issue for invited extended versions.",
+        "**Accepted to the workshop** at [GenAI4Health @ NeurIPS 2026](https://genai4health.github.io/2026-NeurIPS/), and **accepted for a poster presentation** at [NeSy 2026](https://2026.nesyconf.org/). NARS-guided Transformer attention for clinical prediction under extreme missingness, feeding revised symbolic confidence back into attention.",
       technologies: [
         "Python",
         "Machine Learning",
@@ -749,6 +800,18 @@ export const DATA = {
     },
   ],
   personalAchievements: [
+    {
+      title: "GenAI4Health @ NeurIPS 2026",
+      dates: "12 December 2026",
+      description:
+        "**Accepted to the workshop.** [GenAI4Health @ NeurIPS 2026](https://genai4health.github.io/2026-NeurIPS/), the Third Workshop on GenAI for Health, held in Sydney during the 40th Conference on Neural Information Processing Systems. The paper is \"Dynamic Evidential Routing: An Auditable Neurosymbolic Interface for Clinical Transformers Under Extreme Missingness.\" [OpenReview](https://openreview.net/forum?id=ONhXMZVkgE).",
+    },
+    {
+      title: "NeSy 2026",
+      dates: "1–4 September 2026",
+      description:
+        "**Accepted for a poster presentation.** [NeSy 2026](https://2026.nesyconf.org/), the 20th International Conference on Neurosymbolic Learning and Reasoning, in Lisbon. The paper is \"Dynamic Evidential Routing: A Neurosymbolic Transformer Interface for Calibrated Clinical Prediction Under Extreme Missingness.\" [OpenReview](https://openreview.net/forum?id=KE2aEix0TH).",
+    },
     {
       title: "NSUCRYPTO 2026",
       dates: "2026",

@@ -84,6 +84,10 @@ export function getKnowledgeChunks(): KnowledgeChunk[] {
       source: `project/${p.title}`,
       content: `${p.title} (${p.category}, ${p.dates}): ${p.description}\nTechnologies: ${p.technologies.join(", ")}. ${p.href}`,
     })),
+    ...DATA.acceptedPapers.map((paper) => ({
+      source: `paper/${paper.project}/${paper.slug}`,
+      content: `${paper.title} (${paper.dates}): ${paper.description}\nProject: ${paper.project}. ${paper.href}`,
+    })),
     ...DATA.work.map((w) => ({
       source: `work/${w.company}`,
       content: `${w.title} at ${w.company}, ${w.start} to ${w.end}. ${w.description}`,

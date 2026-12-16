@@ -14,6 +14,7 @@ import { ContributionCard } from "@/components/contribution-card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { DATA } from "@/data/resume";
 import { getCachedContributions } from "@/lib/get-cached-contributions";
 import { Download } from "lucide-react";
@@ -187,6 +188,55 @@ export default function Page() {
                 period={formatPeriod(education.start, education.end)}
                 description={education.description}
               />
+            </BlurFade>
+          ))}
+        </div>
+      </section>
+      <section id="accepted-papers">
+        <div className="flex min-h-0 flex-col gap-y-3">
+          <BlurFade delay={BLUR_FADE_DELAY * 8.5}>
+            <h2 className="text-xl font-bold">Accepted papers</h2>
+          </BlurFade>
+          {DATA.acceptedPapers.map((paper, id) => (
+            <BlurFade
+              key={paper.title}
+              delay={BLUR_FADE_DELAY * 9 + id * 0.05}
+            >
+              <Card className="p-4">
+                <div className="flex flex-col gap-y-1 gap-x-3 sm:flex-row sm:items-start sm:justify-between">
+                  <h3 className="text-sm font-semibold leading-snug">
+                    <a
+                      href={paper.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:underline"
+                    >
+                      {paper.title}
+                    </a>
+                  </h3>
+                  <time className="shrink-0 text-xs tabular-nums text-muted-foreground sm:text-right">
+                    {paper.dates}
+                  </time>
+                </div>
+                <div className="prose mt-2 max-w-full text-pretty font-sans text-xs text-muted-foreground sm:text-sm dark:prose-invert">
+                  <Markdown
+                    components={{
+                      a: ({ href, children }) => (
+                        <a
+                          href={href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold text-blue-600 underline dark:text-blue-400"
+                        >
+                          {children}
+                        </a>
+                      ),
+                    }}
+                  >
+                    {paper.description}
+                  </Markdown>
+                </div>
+              </Card>
             </BlurFade>
           ))}
         </div>

@@ -128,6 +128,10 @@ export function projectCatalog(query: string) {
 export function sourceUrl(source: string): string | undefined {
   const project = projects.find((p) => source === `project/${p.name}`);
   if (project) return project.url;
+  const paper = DATA.acceptedPapers.find(
+    (entry) => source === `paper/${entry.project}/${entry.slug}`,
+  );
+  if (paper) return paper.href;
   const repo = source.match(/^rag\/github-([^/]+)\//)?.[1];
   if (repo?.startsWith("arjuncodess-"))
     return `https://github.com/ArjunCodess/${repo.slice("arjuncodess-".length)}`;
@@ -168,7 +172,11 @@ export async function retrieveChatContext(
   if (plan.catalog) return projectCatalog(plan.query);
   const current = getKnowledgeChunks();
   const facts = plan.entities.flatMap((p) =>
-    current.filter((c) => c.source === `project/${p.name}`),
+    current.filter(
+      (c) =>
+        c.source === `project/${p.name}` ||
+        c.source.startsWith(`paper/${p.name}/`),
+    ),
   );
   // exact status questions need current facts, not older readmes.
   if (

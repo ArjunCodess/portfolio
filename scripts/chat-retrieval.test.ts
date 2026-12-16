@@ -168,8 +168,9 @@ test("current acceptance facts bypass old readmes and remote retrieval", async (
     planRetrieval(turns("where was NGTA accepted?")),
     AbortSignal.timeout(1000),
   );
-  assert.ok(context.includes("Accepted at"));
-  assert.ok(context.includes("GenAI4Health 2026"));
+  assert.ok(context.includes("GenAI4Health @ NeurIPS 2026"));
+  assert.ok(context.includes("poster presentation"));
+  assert.ok(context.includes("Calibrated Clinical Prediction"));
   assert.ok(
     context.includes("source url: https://github.com/ArjunCodess/NGTA"),
   );
@@ -202,7 +203,8 @@ test("comparison evidence includes current facts for both projects", async () =>
 test("keyword retrieval finds representative portfolio evidence", () => {
   const chunks = getKnowledgeChunks();
   const cases = [
-    ["NGTA accepted NeSy", "project/NGTA"],
+    ["NGTA accepted NeSy", "paper/NGTA"],
+    ["CREST ISFO detector outages", "project/CREST"],
     ["MINTS nucleotide transformers", "project/MINTS"],
     ["PRISM conjunction risk", "project/PRISM"],
     ["Lodha Genius Programme", "education/Lodha"],
