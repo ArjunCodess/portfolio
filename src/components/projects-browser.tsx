@@ -30,7 +30,20 @@ export function ProjectsBrowser({
   const visibleProjects = hasFilters
     ? projects.filter((project) => project.category === selectedCategory)
     : projects;
-  const rows = arrangeProjectRows(visibleProjects, order);
+  const leadProjects = featuredOnly
+    ? visibleProjects.filter(
+        (project) => "lead" in project && project.lead === true,
+      )
+    : [];
+  const leadTitles = new Set(leadProjects.map((project) => project.title));
+  const rows = arrangeProjectRows(
+    visibleProjects.filter((project) => !leadTitles.has(project.title)),
+    order,
+  );
+  const displayRows = [
+    ...rows,
+    ...leadProjects.map((project) => [project]),
+  ];
 
   return (
     <div className="mx-auto max-w-[800px] space-y-6">
@@ -107,7 +120,7 @@ export function ProjectsBrowser({
 
       {visibleProjects.length > 0 ? (
         <div className="space-y-3">
-          {rows.map((rowProjects, rowIndex) => {
+          {displayRows.map((rowProjects, rowIndex) => {
             const hasImage = Boolean(
               "image" in rowProjects[0] && rowProjects[0].image,
             );
