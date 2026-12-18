@@ -37,6 +37,13 @@ export const CERTIFICATE_GROUPS = [
         content:
           "My entry with Saksham Yadav won first prize at Xavier University's AI Vulnerability Challenge. The recognition came with an 11-inch iPad with the A16 chip and 128GB of storage, an unusually tangible reward for investigating AI vulnerabilities.",
       },
+      {
+        src: "/certificates/insef-2026.jpg",
+        title: "INSEF Regional Fair",
+        description: "Bronze award, 2025-26",
+        content:
+          "I received a Bronze award at the online INSEF Regional Fair 2025-26, held from 3 to 11 January 2026, for presenting MEN2 Predictor, a rare disease machine learning project I built with Harnoor Kaur.",
+      },
     ],
   },
   {
