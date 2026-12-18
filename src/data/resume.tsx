@@ -366,7 +366,7 @@ export const DATA = {
       category: "Research",
       featured: false,
       description:
-        "**INSEF Regional Fair Bronze Prize Winner.** Medical ML pipeline for predicting MEN2 syndrome. Achieves 97.20% accuracy with 100% sensitivity on real clinical data from 152 patients across 20 studies (24 RET variants).",
+        "**INSEF Regional Fair Bronze Prize Winner.** Medical ML benchmark for medullary thyroid carcinoma status in RET carriers. XGBoost reaches 93.3% sensitivity and 83.3% accuracy on real data from 149 carriers across 10 studies (14 RET variants).",
       technologies: [
         "Python",
         "Machine Learning",
@@ -851,7 +851,7 @@ export const DATA = {
       title: "INSEF Regional Fair (Online)",
       dates: "2025",
       description:
-        "Bronze prize for [MEN2 Predictor](https://insef.org/insef/INSEF_Regional_Fair_Online_2025_26_Results.htm), a medical ML research project achieving 97.20% accuracy with 100% sensitivity in rare disease prediction.",
+        "Bronze prize for [MEN2 Predictor](https://insef.org/insef/INSEF_Regional_Fair_Online_2025_26_Results.htm), a medical ML research project on rare disease prediction.",
     },
     {
       title: "Runner H AI Agent Prompting Challenge",

@@ -294,7 +294,7 @@ Leading HackSpace, a student-run technology club at City Montessori School, focu
 
 **Specializations:**
 
-- Medical ML (MEN2 biomarker prediction - 97.20% accuracy, 100% recall)
+- Medical ML (MEN2 biomarker prediction - XGBoost with 93.3% sensitivity and 83.3% accuracy on 149 real RET carriers)
 - RAG systems (Retrieval-Augmented Generation)
 - AI integration in web apps
 - Data analysis
