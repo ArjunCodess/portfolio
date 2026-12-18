@@ -12,7 +12,7 @@
 
 ## 🧐 About
 
-Hi, I'm **Arjun Vijay Prakash**, a 16-year-old full-stack developer, researcher, technical writer, and CTO at [Pilot](https://github.com/getpilot) from Lucknow, India. I work on neuro-symbolic AI, mechanistic interpretability, computational genomics, medical AI, and space debris monitoring. I'm also an associate editor at Synthica.
+Hi, I'm **Arjun Vijay Prakash**, a 17-year-old full-stack developer, researcher, technical writer, and CTO at [Pilot](https://github.com/getpilot) from Lucknow, India. I work on neuro-symbolic AI, mechanistic interpretability, computational genomics, medical AI, and space debris monitoring. I'm also an associate editor at Synthica.
 
 - **NGTA accepted at NeSy 2026 and GenAI4Health 2026**, a NeurIPS 2026 workshop.
 - **First prize at Xavier University's AI Vulnerability Challenge**, competing with Saksham Yadav as Team Cipher Force. The competition brought together 187 teams from 97 schools across 20 cities. [Official result](https://www.linkedin.com/feed/update/urn:li:activity:7510232515480145920/).
