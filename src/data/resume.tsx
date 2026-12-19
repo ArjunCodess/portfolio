@@ -828,6 +828,12 @@ export const DATA = {
   ],
   personalAchievements: [
     {
+      title: "ISFO 2027",
+      dates: "25–28 May 2027",
+      description:
+        "**Abstract accepted for a speaker presentation.** [ISFO 2027](https://itsaustralia-its-australia-5th-isfo.eventsairsite.com/), the 5th International Symposium on Freeway and Tollway Operations, in Melbourne. The abstract is \"Testing Freeway Detector Outages, Reporting Delays with Archived Traffic Data.\" [CREST](https://github.com/ArjunCodess/CREST).",
+    },
+    {
       title: "AGENTVERIFY @ ICSE 2027",
       dates: "25 April 2027",
       description:
