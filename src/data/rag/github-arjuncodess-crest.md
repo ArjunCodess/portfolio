@@ -1,7 +1,7 @@
 # GitHub README: arjuncodess/crest
 
 > Repository: https://github.com/arjuncodess/crest
-> Retrieved: 2026-12-18T12:44:49.077Z
+> Retrieved: 2026-12-19T10:46:36.292Z
 > Technical reference snapshot. Current personal facts, achievements, and project status are maintained separately.
 
 # CREST
@@ -9,6 +9,8 @@
 **Constrained Reconstruction and Estimation of Spatiotemporal Traffic**
 
 CREST reconstructs missing freeway measurements, predicts short-horizon queues, and estimates nonnegative path flows from sparse link counts. It combines graph and temporal features, wave-aware residual models, physical feasibility constraints, and explicitly attributed external checkpoints. Numerical replay makes the final predictions inspectable; generalization to real traffic remains untested.
+
+**Abstract accepted for a speaker presentation at [ISFO 2027](https://itsaustralia-its-australia-5th-isfo.eventsairsite.com/)**, the 5th International Symposium on Freeway and Tollway Operations, in Melbourne (25–28 May 2027). The accepted abstract is "Testing Freeway Detector Outages, Reporting Delays with Archived Traffic Data."
 
 The research implementation by **Arjun Vijay Prakash** covers four connected tasks on the synthetic TrafficFlowBench participant release:
 
