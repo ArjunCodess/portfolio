@@ -828,6 +828,12 @@ export const DATA = {
   ],
   personalAchievements: [
     {
+      title: "AGENTVERIFY @ ICSE 2027",
+      dates: "25 April 2027",
+      description:
+        "**Accepted for publication and presentation.** [AGENTVERIFY 2027](https://agentverify2027.github.io/), the 1st International Workshop on Infrastructure for Trustworthy Software Agents, co-located with ICSE 2027 in Dublin. The paper is \"Separating Supervisor Publication Requests from Enforced Outcomes.\" [SEAL](https://github.com/ArjunCodess/SEAL).",
+    },
+    {
       title: "GenAI4Health @ NeurIPS 2026",
       dates: "12 December 2026",
       description:
