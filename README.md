@@ -15,6 +15,7 @@
 Hi, I'm **Arjun Vijay Prakash**, a 17-year-old full-stack developer, researcher, technical writer, and CTO at [Pilot](https://github.com/getpilot) from Lucknow, India. I work on neuro-symbolic AI, mechanistic interpretability, computational genomics, medical AI, and space debris monitoring. I'm also an associate editor at Synthica.
 
 - **NGTA accepted at NeSy 2026 and GenAI4Health 2026**, a NeurIPS 2026 workshop.
+- **SEAL accepted at AGENTVERIFY 2027**, an ICSE 2027 workshop.
 - **First prize at Xavier University's AI Vulnerability Challenge**, competing with Saksham Yadav as Team Cipher Force. The competition brought together 187 teams from 97 schools across 20 cities. [Official result](https://www.linkedin.com/feed/update/urn:li:activity:7510232515480145920/).
 - **Selected for YC Startup School India**, with an 8% event acceptance rate.
 - **35000+ followers and 420,000+ views** on [DEV.to](https://dev.to/arjuncodess), with **$2,450 earned** through technical writing.
@@ -24,6 +25,7 @@ Hi, I'm **Arjun Vijay Prakash**, a 17-year-old full-stack developer, researcher,
 ### Current Research
 
 - **[NGTA](https://github.com/ArjunCodess/NGTA):** NARS-guided Transformer attention for clinical prediction under extreme missingness. NeSy plans primary proceedings in PMLR and a Neurosymbolic Artificial Intelligence journal special issue for invited extended versions. These are [conference publication plans](https://2026.nesyconf.org/call-for-papers/), not confirmation that NGTA is published or accepted by the journal.
+- **[SEAL](https://github.com/ArjunCodess/SEAL):** Separating what LLM supervisors ask to publish from what a code gate lets through. Accepted at AGENTVERIFY 2027.
 - **[MINTS](https://github.com/ArjunCodess/MINTS):** Mechanistic interpretability for genomic transformers. Submitted to GLBIO 2027.
 - **[PRISM](https://github.com/ArjunCodess/PRISM):** Forecasting reported conjunction risk for space debris monitoring. Submitted to Advances in Space Research.
 - **[HYDRA-ccRCC](https://github.com/ArjunCodess/HYDRA-ccRCC):** Kidney-cancer transcriptomics and prognostic evidence auditing. Planned submission to Bioinformatics Advances.
@@ -35,7 +37,7 @@ Hi, I'm **Arjun Vijay Prakash**, a 17-year-old full-stack developer, researcher,
 - **Animations** using Motion, with the page and bottom navbar shifting left when chat opens.
 - **Dark/light mode** with system preference detection and responsive layouts.
 - **Certificate gallery** using Aceternity UI's expandable cards, with full-image previews, keyboard controls, and external certificate links.
-- **Project showcase** featuring four full-stack and four research projects on the homepage. The `/projects` archive adds exclusive category filters, sorting, and an Others category.
+- **Project showcase** featuring four full-stack and six research projects on the homepage. The `/projects` archive adds exclusive category filters, sorting, and an Others category.
 - **Compact open-source cards** with short descriptions and direct contribution links.
 - **Guestbook** and a cached GitHub activity graph.
 - **AI chatbot with RAG**, combining semantic search with keyword matching over portfolio facts and personal Markdown.
