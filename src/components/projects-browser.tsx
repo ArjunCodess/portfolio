@@ -40,10 +40,18 @@ export function ProjectsBrowser({
     visibleProjects.filter((project) => !leadTitles.has(project.title)),
     order,
   );
-  const displayRows = [
-    ...rows,
-    ...leadProjects.map((project) => [project]),
-  ];
+  const hasImageFor = (project: (typeof projects)[number]) =>
+    Boolean("image" in project && project.image);
+  const displayRows = [...rows];
+  for (const project of leadProjects) {
+    const last = displayRows.at(-1);
+    // a lead card stays last, filling a half-empty row when the layouts match.
+    if (last?.length === 1 && hasImageFor(last[0]) === hasImageFor(project)) {
+      displayRows[displayRows.length - 1] = [last[0], project];
+    } else {
+      displayRows.push([project]);
+    }
+  }
 
   return (
     <div className="mx-auto max-w-[800px] space-y-6">
