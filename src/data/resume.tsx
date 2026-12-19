@@ -240,6 +240,15 @@ export const DATA = {
         "[ISFO 2027](https://itsaustralia-its-australia-5th-isfo.eventsairsite.com/) is the 5th International Symposium on Freeway and Tollway Operations, the global forum where operators, engineers, and researchers compare how they run the busiest freeways and tollways. The series has met since 2006, in Athens, Honolulu, Berlin, and Vienna, and this edition is the first in Australia. ITS Australia and the Transportation Research Board co-host it at the Melbourne Convention and Exhibition Centre, under TRB's ACP20 Freeway Operations committee.\n\n**Abstract accepted for a speaker presentation** in the Technological Innovations theme. The project code is in [CREST](https://github.com/ArjunCodess/CREST).",
     },
     {
+      title: "Separating Supervisor Publication Requests from Enforced Outcomes",
+      project: "SEAL",
+      slug: "agentverify-2027",
+      href: "https://github.com/ArjunCodess/SEAL",
+      dates: "25 April 2027",
+      description:
+        "[AGENTVERIFY 2027](https://agentverify2027.github.io/) is the 1st International Workshop on Infrastructure for Trustworthy Software Agents, co-located with ICSE 2027 in Dublin. It covers the safety, reliability, and verification of agentic AI systems. In its first edition, 39 of 57 valid submissions were accepted, each after three reviews.\n\n**Accepted for publication and presentation.** The project code is in [SEAL](https://github.com/ArjunCodess/SEAL).",
+    },
+    {
       title:
         "Dynamic Evidential Routing: An Auditable Neurosymbolic Interface for Clinical Transformers Under Extreme Missingness",
       project: "NGTA",
@@ -276,6 +285,24 @@ export const DATA = {
         {
           type: "Source Code",
           href: "https://github.com/ArjunCodess/CREST",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+    },
+    {
+      title: "SEAL",
+      href: "https://github.com/ArjunCodess/SEAL",
+      dates: "2026",
+      active: true,
+      category: "Research",
+      featured: true,
+      description:
+        "**Accepted for publication and presentation** at [AGENTVERIFY 2027](https://agentverify2027.github.io/), an ICSE 2027 workshop. Controlled study of LLM supervisors that separates what a model asks to publish from what a code gate actually lets through, across four kinds of evidence and 960 scheduled episodes.",
+      technologies: ["Python", "LLM Evaluation", "Agent Oversight", "Research"],
+      links: [
+        {
+          type: "Source Code",
+          href: "https://github.com/ArjunCodess/SEAL",
           icon: <Icons.github className="size-3" />,
         },
       ],
