@@ -205,14 +205,7 @@ export default function Page() {
               <Card className="p-4">
                 <div className="flex flex-col gap-y-1 gap-x-3 sm:flex-row sm:items-start sm:justify-between">
                   <h3 className="text-sm font-semibold leading-snug">
-                    <a
-                      href={paper.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline"
-                    >
-                      {paper.title}
-                    </a>
+                    {paper.title}
                   </h3>
                   <time className="shrink-0 text-xs tabular-nums text-muted-foreground sm:text-right">
                     {paper.dates}
