@@ -35,31 +35,6 @@
 % title, organisation, dates
 \newcommand{\role}[3]{\textbf{#1}, \textit{#2}\hfill #3\par}
 
-% legacy commands
-\usepackage{array}
-\newcommand{\resumeItem}[2]{
-  \item\small{
-    \textbf{#1}{: #2 \vspace{-2pt}}
-  }
-}
-
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}\item
-    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-5pt}
-}
-
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
-
-\renewcommand{\labelitemii}{$\circ$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt]}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-
 %-------------------------------------------
 
 \begin{document}
@@ -143,18 +118,9 @@ Researcher and software engineer working on neuro-symbolic and interpretable AI 
 
 %--------SKILLS------------
 \section{Skills}
-\vspace{1pt}
-\small{
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}}
-\textbf{Web / App} & \textbf{AI / Data} & \textbf{Embedded / Hardware} \\
-TypeScript, React, Next.js, Node.js, PostgreSQL, MongoDB, Supabase, Tailwind CSS &
-Python, scikit-learn, XGBoost, LightGBM, SHAP, pandas, NumPy, Gemini API &
-ESP32, Arduino C++, I2C OLED, rotary encoder, DHT11, MQ-135, Wi-Fi/NTP, robotics, 3D modelling \\
-\textbf{Research / Editorial} & \textbf{Leadership / Community} & \\
-Research writing, peer review, editorial standards, technical writing &
-Team management, workshop planning, club leadership & \\
-\end{tabular*}
-}
+\textbf{Languages:} Python, TypeScript, JavaScript, R, C++, SQL\par
+\textbf{ML \& Research:} PyTorch, scikit-learn, XGBoost, SHAP, pandas, NumPy, mechanistic interpretability, conformal prediction\par
+\textbf{Web \& Systems:} React, Next.js, Node.js, FastAPI, PostgreSQL, MongoDB, Drizzle ORM, ESP32/Arduino
 
 %-------------------------------------------
 \end{document}
