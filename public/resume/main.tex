@@ -6,45 +6,37 @@
 
 \documentclass[letterpaper,10pt]{article}
 
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.42in]{geometry}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[pdftex]{hyperref}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage[pdftex,hidelinks]{hyperref}
 \hypersetup{pdftitle={Arjun Vijay Prakash - Resume},pdfauthor={Arjun Vijay Prakash}}
-\usepackage{fancyhdr}
-\usepackage{array}
-\usepackage{setspace}
 
-\pagestyle{fancy}
-\fancyhf{}
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
+\input{glyphtounicode}
+\pdfgentounicode=1
 
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.52in}
-\addtolength{\evensidemargin}{-0.52in}
-\addtolength{\textwidth}{1.04in}
-\addtolength{\topmargin}{-.62in}
-\addtolength{\textheight}{1.2in}
-
+\pagestyle{empty}
 \urlstyle{same}
 \raggedbottom
 \raggedright
-\setlength{\tabcolsep}{0in}
-\setstretch{1.0}
+\setlength{\parindent}{0pt}
 
 % Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.3em,itemsep=0pt,topsep=1pt,parsep=0pt,partopsep=0pt}
 
 %-------------------------
 % Custom commands
+% title, organisation, dates
+\newcommand{\role}[3]{\textbf{#1}, \textit{#2}\hfill #3\par}
+
+% legacy commands
+\usepackage{array}
 \newcommand{\resumeItem}[2]{
   \item\small{
     \textbf{#1}{: #2 \vspace{-2pt}}
@@ -73,10 +65,16 @@
 \begin{document}
 
 %----------HEADING-----------------
-\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{https://arjuncodess.is-a.dev/}{\Large Arjun Vijay Prakash}} & Email: \href{mailto:arjunv.prakash12345@gmail.com}{arjunv.prakash12345@gmail.com}\\
-  \href{https://github.com/arjuncodess}{https://github.com/arjuncodess} $|$ \href{https://arjuncodess.is-a.dev/}{arjuncodess.is-a.dev} & Mobile: +91 8601404303 \\
-\end{tabular*}
+\begin{center}
+  {\LARGE\bfseries Arjun Vijay Prakash}\par
+  \vspace{2pt}
+  Lucknow, India $\cdot$ +91 8601404303 $\cdot$
+  \href{mailto:arjunv.prakash12345@gmail.com}{arjunv.prakash12345@gmail.com} $\cdot$
+  \href{https://arjuncodess.is-a.dev/}{arjuncodess.is-a.dev} $\cdot$
+  \href{https://github.com/ArjunCodess}{github.com/ArjunCodess}\par
+\end{center}
+\vspace{-3pt}
+Researcher and software engineer working on neuro-symbolic and interpretable AI for healthcare and genomics. Founder of an independent AI lab, with merged contributions to Grafana, Effect, Storybook and ripgrep.
 
 %-----------EDUCATION-----------------
 \section{Education}
