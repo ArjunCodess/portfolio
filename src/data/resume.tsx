@@ -852,6 +852,12 @@ export const DATA = {
         "**Accepted for a poster presentation.** [NeSy 2026](https://2026.nesyconf.org/), the 20th International Conference on Neurosymbolic Learning and Reasoning, in Lisbon. The paper is \"Dynamic Evidential Routing: A Neurosymbolic Transformer Interface for Calibrated Clinical Prediction Under Extreme Missingness.\" [OpenReview](https://openreview.net/forum?id=KE2aEix0TH).",
     },
     {
+      title: "Mentorship: NeuroScope at INSEF-Plus",
+      dates: "2026-27",
+      description:
+        "A project I mentored, [NeuroScope](https://github.com/vedikaguptain-glitch/Neuroscope), was **selected for the [INSEF-Plus Regional Fair (Online) 2026-27](https://sciencesociety.in/insef/INSEF_Plus_RegionalFair_2026_27.htm)** in Behavioural Science. It is student-led research by a two-student team, asking whether choices across different decision-making tasks can be studied as one continuous behavioural sequence.",
+    },
+    {
       title: "NSUCRYPTO 2026",
       dates: "2026",
       description:

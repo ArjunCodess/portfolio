@@ -371,6 +371,8 @@ Leading HackSpace, a student-run technology club at City Montessori School, focu
 - Started the "to my love." series: https://arjunwritess.medium.com/list/to-my-love-758949c73be0
 - Stopped daily LeetCode and Spanish practice after a 600-day streak. Earlier streak counts in the 2025 retrospective describe that historical period.
 
+- Mentored NeuroScope, a student-led research project by a two-student team from City Montessori School, Kanpur Road, Lucknow. It was selected for the INSEF-Plus Regional Fair (Online) 2026-27: India + International, in the Behavioural Science subject, Senior category; results were announced on 26 December 2026 with Arjun listed as guide. This is a selection for the fair, not an award, and it is the students' project rather than Arjun's own. NeuroScope records five connected decision activities (240 trials) and trains a self-supervised transformer encoder to study whether choices across tasks can be modelled as one behavioural sequence; its results are exploratory and it draws no clinical conclusions. Repository: https://github.com/vedikaguptain-glitch/Neuroscope. Selection results: https://sciencesociety.in/insef/INSEF_Plus_RegionalFair_2026_27.htm
+
 **Challenge naming:** The official name is Hidden Prompt: National AI Vulnerability Challenge 2026. Use the shorter name "Xavier University's AI Vulnerability Challenge" in visitor-facing answers.
 
 ### Hidden Prompt 2026 result sources
